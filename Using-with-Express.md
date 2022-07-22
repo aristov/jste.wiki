@@ -1,5 +1,3 @@
-# Example of using with Express
-
 app.js
 
 ```js
