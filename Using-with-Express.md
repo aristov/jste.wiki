@@ -5,6 +5,7 @@ const express = require('express')
 const app = express()
 
 app.set('view engine', 'jste')
+
 app.get('/', (req, res) => res.render('app', {
   lang : 'en',
   title : 'JSTE Express example',
